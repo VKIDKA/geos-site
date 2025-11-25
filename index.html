@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Профессиональные геодезические услуги в Новосибирске. Топографическая съемка, кадастровые работы, разбивочные работы, исполнительная съемка.">
+    <meta name="keywords" content="геодезия, топографическая съемка, кадастровые работы, геодезист, Новосибирск">
+    <meta name="author" content="GEOSTEP">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://formsubmit.co; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; frame-ancestors 'self'; form-action 'self' https://formsubmit.co; base-uri 'self';">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <title>GEOSTEP - Профессиональные геодезические работы в Новосибирске</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>GEOSTEP</h1>
+                <p>Геодезические работы</p>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav">
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#about">О нас</a>
+                <a href="#calculator">Калькулятор</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="hero-pill">Геодезия полного цикла • Новосибирск и область</span>
+                    <h1 class="hero-title">Точное сопровождение строительства и землеустроения</h1>
+                    <p class="hero-subtitle">
+                        Работаем с 2024 года, выполняем топосъёмку, кадастровые и исполнительные работы для частных и
+                        коммерческих объектов. Современное оборудование, прозрачные сроки и контролируемая точность.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="cta-button primary" data-target="#contact">Обсудить проект</button>
+                        <button class="cta-button ghost" data-target="#services">Смотреть услуги и цены</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="hero-stat-value">7+</span>
+                            <span class="hero-stat-label">лет опыта</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-value">158+</span>
+                            <span class="hero-stat-label">проектов</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-value">24ч</span>
+                            <span class="hero-stat-label">на запуск работ</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-contact">
+                        <div class="hero-contact-header">
+                            <div>
+                                <p>Связаться напрямую</p>
+                                <span>Отвечаем в течение 1 часа</span>
+                            </div>
+                            <span class="hero-status online">Online</span>
+                        </div>
+                        <ul class="hero-contact-list">
+                            <li>
+                                <div>
+                                    <p>Телефон</p>
+                                    <a href="tel:+79999999999">+7 (999) 999-99-99</a>
+                                </div>
+                                <a class="contact-chip" href="tel:+79999999999">Позвонить</a>
+                            </li>
+                            <li>
+                                <div>
+                                    <p>Email</p>
+                                    <a href="mailto:info@geos-nsk.ru">info@geos-nsk.ru</a>
+                                </div>
+                                <button class="contact-chip" data-target="#contact">Написать</button>
+                            </li>
+                            <li>
+                                <div>
+                                    <p>Работаем</p>
+                                    <strong>Пн–Пт 09:00–18:00</strong>
+                                </div>
+                                <button class="contact-chip ghost" data-target="#contact">Оставить заявку</button>
+                            </li>
+                        </ul>
+                        <div class="hero-contact-note">
+                            <p>Срочные вопросы? Укажите это в сообщении — ускорим выезд инженера.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-pill">Цены</span>
+                <h2>Прозрачные тарифы и понятные условия сотрудничества</h2>
+                <p>Базовые ориентиры помогают оценить бюджет. После брифа закрепляем смету в договоре и разбиваем оплату по этапам.</p>
+            </div>
+            <div class="services-pricing" id="pricing">
+                <div class="services-pricing-header">
+                    <h3>Цены на основные услуги</h3>
+                    <p>Берём на себя весь цикл: выезд, полевые работы, камеральную обработку и выдачу документов.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Топографическая съемка</h3>
+                            <div class="pricing-icon">📐</div>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="pricing-item">
+                                <span class="pricing-service">Масштаб 1:500</span>
+                                <span class="pricing-price">от 15 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Масштаб 1:1000</span>
+                                <span class="pricing-price">от 12 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Масштаб 1:2000</span>
+                                <span class="pricing-price">от 10 000 ₽</span>
+                            </div>
+                            <p class="pricing-note">* Цена зависит от площади участка и сложности рельефа</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Кадастровые работы</h3>
+                            <div class="pricing-icon">🗺️</div>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="pricing-item">
+                                <span class="pricing-service">Межевание участка</span>
+                                <span class="pricing-price">от 8 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Уточнение границ</span>
+                                <span class="pricing-price">от 10 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Постановка на учет</span>
+                                <span class="pricing-price">от 5 000 ₽</span>
+                            </div>
+                            <p class="pricing-note">* Включает подготовку межевого плана</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Разбивочные работы</h3>
+                            <div class="pricing-icon">📍</div>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="pricing-item">
+                                <span class="pricing-service">Разбивка фундамента</span>
+                                <span class="pricing-price">от 6 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Разбивка осей здания</span>
+                                <span class="pricing-price">от 8 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Вынос точек в натуру</span>
+                                <span class="pricing-price">от 3 000 ₽</span>
+                            </div>
+                            <p class="pricing-note">* Цена за один выезд</p>
+                        </div>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Исполнительная съемка</h3>
+                            <div class="pricing-icon">✓</div>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="pricing-item">
+                                <span class="pricing-service">Съемка фундамента</span>
+                                <span class="pricing-price">от 7 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Съемка этажа</span>
+                                <span class="pricing-price">от 5 000 ₽</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span class="pricing-service">Съемка фасада</span>
+                                <span class="pricing-price">от 8 000 ₽</span>
+                            </div>
+                            <p class="pricing-note">* Стоимость зависит от площади объекта</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-disclaimer">
+                    <p><strong>Важно:</strong> Финальная стоимость уточняется после осмотра объекта и обсуждения задачи. В калькуляторе ниже можно собрать индивидуальную смету.</p>
+                </div>
+            </div>
+            <div class="services-calculator" id="calculator">
+                <div class="section-header">
+                    <span class="section-pill">Калькулятор</span>
+                    <h2>Подберите нужные работы и получите ориентировочную смету</h2>
+                    <p>Отмечайте услуги и параметры — система мгновенно показывает стоимость и детали. Итоговый бюджет фиксируем после уточнения данных.</p>
+                </div>
+                <div class="calculator-grid">
+                    <form id="calculatorForm" class="calculator-form">
+                        <div class="form-group">
+                            <label>Выберите услуги (можно несколько)</label>
+                            <div class="service-options">
+                                <label class="service-option">
+                                    <input type="checkbox" class="service-checkbox" value="topographic">
+                                    <div class="service-option-content">
+                                        <span class="service-option-title">Топографическая съемка</span>
+                                        <span class="service-option-desc">от 15 000 ₽ (1 га, масштаб 1:500)</span>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="checkbox" class="service-checkbox" value="cadastral">
+                                    <div class="service-option-content">
+                                        <span class="service-option-title">Кадастровые работы</span>
+                                        <span class="service-option-desc">от 8 000 ₽</span>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="checkbox" class="service-checkbox" value="layout">
+                                    <div class="service-option-content">
+                                        <span class="service-option-title">Разбивочные работы</span>
+                                        <span class="service-option-desc">от 6 000 ₽</span>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="checkbox" class="service-checkbox" value="executive">
+                                    <div class="service-option-content">
+                                        <span class="service-option-title">Исполнительная съемка</span>
+                                        <span class="service-option-desc">от 7 000 ₽</span>
+                                    </div>
+                                </label>
+                                <label class="service-option">
+                                    <input type="checkbox" class="service-checkbox" value="support">
+                                    <div class="service-option-content">
+                                        <span class="service-option-title">Геодезическое сопровождение</span>
+                                        <span class="service-option-desc">от 12 000 ₽</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="areaSize">Площадь участка, га (для топографической съемки)</label>
+                                <input type="number" id="areaSize" name="areaSize" min="0.3" step="0.1" value="1">
+                                <small>Базовая стоимость включает 1 га. За каждый дополнительный гектар +3 000 ₽.</small>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="complexity">Сложность объекта</label>
+                                <select id="complexity" name="complexity">
+                                    <option value="1">Стандартная</option>
+                                    <option value="1.15">Повышенная (+15%)</option>
+                                    <option value="1.3">Сложная (+30%)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="deadline">Срок выполнения</label>
+                                <select id="deadline" name="deadline">
+                                    <option value="1">Обычный срок</option>
+                                    <option value="1.2">Срочно (+20%)</option>
+                                    <option value="1.35">Очень срочно (+35%)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="calculator-actions">
+                            <button type="button" id="calculatorReset" class="calculator-reset">Сбросить выбор</button>
+                            <button type="button" class="calculator-contact" data-target="#contact">Отправить заявку</button>
+                        </div>
+                    </form>
+                    <div class="calculator-result">
+                        <div class="result-card">
+                            <p class="result-label">Предварительная стоимость</p>
+                            <p class="result-value" id="calculatorTotal">0 ₽</p>
+                            <p class="result-note">Расчет ориентировочный. Точную стоимость уточняем после обсуждения проекта.</p>
+                        </div>
+                        <div class="selected-services">
+                            <h4>Выбранные услуги</h4>
+                            <ul id="selectedServicesList" class="selected-list">
+                                <li>Не выбрано ни одной услуги</li>
+                            </ul>
+                        </div>
+                        <div class="calculator-breakdown">
+                            <h4>Детали расчета</h4>
+                            <ul id="calculatorBreakdown" class="breakdown-list">
+                                <li>Подберите услуги, чтобы увидеть детали расчета</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-pill">Кейсы</span>
+                <h2>Полевые и камеральные работы, которые мы регулярно выполняем</h2>
+                <p>Каждый проект сопровождаем отчётами, фотофиксацией и цифровыми материалами. Работает единая команда —
+                    поэтому сроки и качество предсказуемы.</p>
+            </div>
+            <div class="portfolio-tags">
+                <span class="tag active">Жилые комплексы</span>
+                <span class="tag">Промышленность</span>
+                <span class="tag">Частные участки</span>
+                <span class="tag">Инфраструктура</span>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/topographic-survey-1.jpg" alt="Топографическая съемка участка" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">📊</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Топографическая съемка земельного участка</h3>
+                        <p class="portfolio-location">📍 Новосибирск, Ленинский район</p>
+                        <p class="portfolio-description">Выполнена топографическая съемка масштаба 1:500 земельного участка площадью 3.2 га для проектирования жилого комплекса. Съемка включала детальное отображение рельефа, существующих коммуникаций, зеленых насаждений и границ участка. Подготовлен топографический план в электронном и бумажном виде.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Топосъемка</span>
+                            <span class="portfolio-tag">Масштаб 1:500</span>
+                            <span class="portfolio-tag">3.2 га</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/executive-survey-1.jpg" alt="Исполнительная съемка здания" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">🏗️</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Исполнительная съемка многоэтажного жилого дома</h3>
+                        <p class="portfolio-location">📍 Новосибирск, Центральный район</p>
+                        <p class="portfolio-description">Проведена исполнительная геодезическая съемка 12-этажного жилого дома на этапе завершения строительства. Выполнены измерения фактических координат углов здания, контроль вертикальности конструкций, съемка фасадов. Подготовлен отчет о соответствии фактических параметров проектной документации.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Исполнительная съемка</span>
+                            <span class="portfolio-tag">12 этажей</span>
+                            <span class="portfolio-tag">Контроль качества</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/cadastral-works-1.jpg" alt="Кадастровые работы" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">🗺️</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Кадастровые работы и межевание участка</h3>
+                        <p class="portfolio-location">📍 Новосибирская область, Искитимский район</p>
+                        <p class="portfolio-description">Выполнены кадастровые работы по уточнению границ земельного участка площадью 15 соток. Проведено межевание с согласованием границ с соседями, подготовлен межевой план. Участок успешно поставлен на кадастровый учет в Росреестре. Срок выполнения работ - 45 дней.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Межевание</span>
+                            <span class="portfolio-tag">Кадастровый учет</span>
+                            <span class="portfolio-tag">15 соток</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/layout-works-1.jpg" alt="Разбивочные работы" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">📍</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Разбивочные работы для строительства коттеджа</h3>
+                        <p class="portfolio-location">📍 Новосибирск, Советский район</p>
+                        <p class="portfolio-description">Выполнена разбивка осей и контуров фундамента индивидуального жилого дома. Перенесены в натуру основные оси здания согласно проектной документации. Установлены разбивочные знаки для контроля строительных работ. Обеспечена точность разбивки ±2 см.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Разбивочные работы</span>
+                            <span class="portfolio-tag">Частное строительство</span>
+                            <span class="portfolio-tag">Высокая точность</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/engineering-survey-1.jpg" alt="Инженерные изыскания" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">🔧</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Геодезическое сопровождение строительства</h3>
+                        <p class="portfolio-location">📍 Новосибирск, Калининский район</p>
+                        <p class="portfolio-description">Осуществлено геодезическое сопровождение строительства торгового центра. Выполнены разбивочные работы на всех этапах строительства, исполнительные съемки фундамента, каркаса и кровли. Обеспечен постоянный контроль геометрических параметров объекта. Подготовлена полная исполнительная документация.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Сопровождение</span>
+                            <span class="portfolio-tag">Коммерческий объект</span>
+                            <span class="portfolio-tag">Полный цикл</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <!-- Для добавления изображения замените portfolio-placeholder на img:
+                        <img src="images/portfolio/land-survey-1.jpg" alt="Съемка линейных объектов" loading="lazy">
+                        -->
+                        <div class="portfolio-placeholder">🛣️</div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Топографическая съемка для проектирования дороги</h3>
+                        <p class="portfolio-location">📍 Новосибирская область</p>
+                        <p class="portfolio-description">Выполнена топографическая съемка полосы отвода для проектирования автомобильной дороги протяженностью 2.8 км. Съемка выполнена в масштабе 1:500 с детальным отображением рельефа, существующих коммуникаций и пересечений. Подготовлен цифровой план в формате AutoCAD для проектировщиков.</p>
+                        <div class="portfolio-details">
+                            <span class="portfolio-tag">Линейные объекты</span>
+                            <span class="portfolio-tag">2.8 км</span>
+                            <span class="portfolio-tag">AutoCAD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-pill">О специалисте</span>
+                <h2>Личный контроль за качеством и прямое общение без посредников</h2>
+                <p>Ващук Степан Николаевич — инженер-геодезист, 10+ лет в проектировании и строительстве. Работаем как с частными
+                    заказами, так и с крупными девелоперами.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card accent">
+                    <div class="specialist-info">
+                        <h3 class="specialist-name">Ващук Степан Николаевич</h3>
+                        <p class="specialist-description">Лично выезжаю на ключевые этапы, проверяю отчёты и согласовываю документы. В команде — инженеры,
+                            прошедшие аттестацию СРО.</p>
+                    </div>
+                    <div class="education-section">
+                        <h4>Образование и аттестации</h4>
+                        <ul class="education-list">
+                            <li>НГТИК — Геодезические и кадастровые работы</li>
+                            <li>СГУГИТ — Инженер-геодезист</li>
+                            <li>Членство в СРО кадастровых инженеров</li>
+                        </ul>
+                    </div>
+                    <div class="about-metrics">
+                        <div class="metric-card">
+                            <span class="metric-value">18</span>
+                            <span class="metric-label">регионов</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-value">40+</span>
+                            <span class="metric-label">партнёров</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-value">100%</span>
+                            <span class="metric-label">акты приняты с первого раза</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card plain">
+                    <h4>Как работаем</h4>
+                    <ul class="timeline">
+                        <li>
+                            <span>1. Бриф и ТЗ</span>
+                            <p>Собираем исходные данные, согласовываем сроки и формат выдачи.</p>
+                        </li>
+                        <li>
+                            <span>2. Полевые работы</span>
+                            <p>Используем тахеометры Trimble, Leica, ведём журнал контроля.</p>
+                        </li>
+                        <li>
+                            <span>3. Камеральная обработка</span>
+                            <p>Создаём цифровые модели, оформляем исполнительную документацию.</p>
+                        </li>
+                        <li>
+                            <span>4. Сдача и поддержка</span>
+                            <p>Передаём материалы, сопровождаем согласования и авторский надзор.</p>
+                        </li>
+                    </ul>
+                    <div class="features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Современное оборудование</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Собственные шаблоны отчётов</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Фиксированные сроки и бюджет</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Доставка документов курьером</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-pill">FAQ</span>
+                <h2>Ответы на ключевые вопросы перед стартом работ</h2>
+                <p>Если не нашли нужную информацию, отправьте вопрос через форму — вернёмся в течение рабочего дня.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Сколько времени занимает выполнение топографической съемки?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Сроки выполнения топографической съемки зависят от площади участка и сложности рельефа. Для стандартного участка до 1 га съемка выполняется в течение 3-5 рабочих дней. Для больших участков или сложных объектов срок может составлять 7-14 дней. В стоимость входит полевой этап, камеральная обработка и подготовка топографического плана.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Какие документы нужны для проведения кадастровых работ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Для проведения кадастровых работ необходимы следующие документы: правоустанавливающие документы на земельный участок (свидетельство о праве собственности или выписка из ЕГРН), паспорт собственника, документы, подтверждающие границы участка (если есть). Также может потребоваться согласование границ с соседями. Все необходимые документы мы уточним при первичной консультации.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Какова точность геодезических измерений?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Точность измерений зависит от типа выполняемых работ. Для топографической съемки масштаба 1:500 точность составляет ±5-10 см по высоте и ±10-20 см по плану. Для разбивочных работ точность составляет ±1-2 см. Для исполнительной съемки точность зависит от требований проекта, обычно ±2-5 см. Все работы выполняются с использованием современного высокоточного оборудования (электронные тахеометры, GPS/GNSS приемники).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>В каком формате предоставляются результаты работ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Результаты работ предоставляются в нескольких форматах: бумажный вариант (топографический план, межевой план, исполнительная документация) и электронный вариант в форматах AutoCAD (DWG), PDF, а также в форматах для ГИС-систем. Все документы соответствуют требованиям нормативных актов и готовы для подачи в соответствующие органы.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Работаете ли вы в выходные дни?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Основной режим работы: понедельник - пятница с 9:00 до 18:00. Выходные дни возможны по предварительной договоренности и за дополнительную плату. Для срочных работ возможен выезд в выходные дни. Рекомендуем заранее согласовать дату и время проведения работ.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Предоставляете ли вы гарантию на выполненные работы?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, мы предоставляем гарантию на все выполненные работы. Гарантийный срок составляет 1 год с момента сдачи работ. В случае обнаружения ошибок или неточностей в документации, мы бесплатно исправим их. Все работы выполняются в соответствии с требованиями нормативных документов и проходят внутренний контроль качества.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Как происходит оплата работ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Оплата может производиться как наличными, так и безналичным расчетом. Обычно оплата происходит поэтапно: 30-50% предоплата при заключении договора, остальная часть после выполнения работ и сдачи документации. Для постоянных клиентов возможны индивидуальные условия оплаты. Все расчеты оформляются официально с предоставлением необходимых документов.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-pill">Контакты</span>
+                <h2>Расскажите о задаче — подготовим план работ и смету</h2>
+                <p>Ответим в течение рабочего дня, а при срочном запросе перезвоним в течение 60 минут.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="honeypot" aria-hidden="true">
+                            <label for="website">Ваш сайт</label>
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Отправить заявку</button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Контактная информация</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <p><strong>Телефон</strong></p>
+                            <a href="tel:+79999999999">+7 (999) 999-99-99</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <p><strong>Email</strong></p>
+                            <a href="mailto:info@geos-nsk.ru">info@geos-nsk.ru</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <p><strong>Адрес</strong></p>
+                            <p>г. Новосибирск</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕒</span>
+                        <div>
+                            <p><strong>Режим работы</strong></p>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GEOSTEP</h3>
+                    <p>Профессиональные геодезические услуги в Новосибирске</p>
+                    <p class="specialist-footer">Ващук Степан Николаевич</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#services">Топографическая съемка</a></li>
+                        <li><a href="#services">Кадастровые работы</a></li>
+                        <li><a href="#services">Разбивочные работы</a></li>
+                        <li><a href="#services">Исполнительная съемка</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>+7 (999) 999-99-99</p>
+                    <p>info@geos-nsk.ru</p>
+                    <p>г. Новосибирск</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GEOSTEP. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
